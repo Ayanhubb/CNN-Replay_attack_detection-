@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Real vs Fake Face Anti-Spoofing
 
 Real-time face liveness and presentation-attack detection using a **MobileNetV3-Small** classifier trained on the [Replay-Attack](https://www.idiap.ch/en/dataset/replayattack) dataset, plus heuristic fusion for webcam vs mobile-screen replay scenarios.
@@ -102,3 +103,7 @@ Add your license here (e.g. MIT) before publishing.
 
 - [Replay-Attack Dataset](https://www.idiap.ch/en/dataset/replayattack) — Idiap Research Institute
 - PyTorch, OpenCV, MediaPipe
+=======
+# CNN-Replay_attack_detection-
+Real-time face anti-spoofing with MobileNetV3 (Replay-Attack). Webcam app labels faces REAL/FAKE using CNN + fusion + optional liveness. Includes Colab training notebook.
+>>>>>>> ecdfaa2b152f0743b7a6618dd896ed3a66810e7b
