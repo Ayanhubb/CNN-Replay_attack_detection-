@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights (large — use Releases or train locally)
+*.pth
+*.pt
+*.onnx
+
+# Runtime outputs
+face_antispoofing/logs/
+face_antispoofing/screenshots/
+*.mp4
+*.avi
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Env secrets
+.env
+.env.*
